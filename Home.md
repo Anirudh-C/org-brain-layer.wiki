@@ -1,2 +1,5 @@
-# Org-Brain
-This is the wiki of the spacemacs layer for org-brain
+# Home
+Welcome to the wiki for the Spacemacs layer for [org-brain](https://github.com/kungsgeten/org-brain)
+
+## Install
+## Usage
